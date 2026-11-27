@@ -7,7 +7,7 @@
     "car": "Ford Mustang GT",
     "poles": 9,
     "wins": 6,
-    "points": 5150,
+    "points": 5189,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -21,8 +21,8 @@
     "name": "Brodie Kostecki",
     "car": "Ford Mustang GT",
     "poles": 7,
-    "wins": 9,
-    "points": 5120,
+    "wins": 10,
+    "points": 5170,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -37,7 +37,7 @@
     "car": "Ford Mustang GT",
     "poles": 6,
     "wins": 7,
-    "points": 5096,
+    "points": 5138,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -67,7 +67,7 @@
     "car": "Ford Mustang GT",
     "poles": 2,
     "wins": 1,
-    "points": 2432,
+    "points": 2454,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -82,7 +82,7 @@
     "car": "Ford Mustang GT",
     "poles": 3,
     "wins": 2,
-    "points": 2404,
+    "points": 2421,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -97,7 +97,7 @@
     "car": "Chev Camaro ZL1",
     "poles": 1,
     "wins": 2,
-    "points": 2284,
+    "points": 2308,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -112,7 +112,7 @@
     "car": "Ford Mustang GT",
     "poles": 0,
     "wins": 2,
-    "points": 2270,
+    "points": 2303,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -125,9 +125,9 @@
     "team": "Mobil1 Truck Assist Racing",
     "name": "Ryan Wood",
     "car": "Toyota GR Supra",
-    "poles": 2,
+    "poles": 3,
     "wins": 1,
-    "points": 1889,
+    "points": 1935,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -142,7 +142,7 @@
     "car": "Toyota GR Supra",
     "poles": 1,
     "wins": 1,
-    "points": 1815,
+    "points": 1828,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -157,7 +157,7 @@
     "car": "Chev Camaro ZL1",
     "poles": 0,
     "wins": 0,
-    "points": 1709,
+    "points": 1739,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -187,7 +187,7 @@
     "car": "Ford Mustang GT",
     "poles": 0,
     "wins": 0,
-    "points": 1631,
+    "points": 1642,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -202,7 +202,7 @@
     "car": "Chev Camaro ZL1",
     "poles": 0,
     "wins": 0,
-    "points": 1599,
+    "points": 1625,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -211,13 +211,13 @@
   },
   {
     "place": 15,
-    "number": 48,
+    "number": 20,
     "team": "Snowy River Caravans Racing",
     "name": "David Reynolds",
     "car": "Chev Camaro ZL1",
     "poles": 0,
     "wins": 0,
-    "points": 1369,
+    "points": 1387,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -262,7 +262,7 @@
     "car": "Toyota GR Supra",
     "poles": 0,
     "wins": 0,
-    "points": 1219,
+    "points": 1231,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -292,7 +292,7 @@
     "car": "Ford Mustang GT",
     "poles": 0,
     "wins": 0,
-    "points": 992,
+    "points": 1008,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -307,7 +307,7 @@
     "car": "Toyota GR Supra",
     "poles": 0,
     "wins": 0,
-    "points": 962,
+    "points": 982,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -316,13 +316,13 @@
   },
   {
     "place": 22,
-    "number": 11,
-    "team": "Objective Racing",
-    "name": "Jackson Walls",
-    "car": "Ford Mustang GT",
+    "number": 9,
+    "team": "Erebus Motorsport",
+    "name": "Jobe Stewart",
+    "car": "Chev Camaro ZL1",
     "poles": 0,
     "wins": 0,
-    "points": 835,
+    "points": 858,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -331,13 +331,13 @@
   },
   {
     "place": 23,
-    "number": 9,
-    "team": "Erebus Motorsport",
-    "name": "Jobe Stewart",
-    "car": "Chev Camaro ZL1",
+    "number": 11,
+    "team": "Objective Racing",
+    "name": "Jackson Walls",
+    "car": "Ford Mustang GT",
     "poles": 0,
     "wins": 0,
-    "points": 830,
+    "points": 849,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
