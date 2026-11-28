@@ -38,7 +38,7 @@ header('Content-Type: application/json');
     "team": "Red Bull Ampol Racing",
     "name": "Broc Feeney",
     "car": "Ford Mustang GT",
-    "poles": 6,
+    "poles": 7,
     "wins": 7,
     "points": 5138,
     "odds": {
