@@ -4,13 +4,13 @@ header('Content-Type: application/json');
 [
   {
     "place": 1,
-    "number": 19,
-    "team": "Penrite Racing",
-    "name": "Matthew Payne",
+    "number": 88,
+    "team": "Red Bull Ampol Racing",
+    "name": "Broc Feeney",
     "car": "Ford Mustang GT",
-    "poles": 9,
-    "wins": 6,
-    "points": 5286,
+    "poles": 8,
+    "wins": 9,
+    "points": 5388,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -19,6 +19,21 @@ header('Content-Type: application/json');
   },
   {
     "place": 2,
+    "number": 19,
+    "team": "Penrite Racing",
+    "name": "Matthew Payne",
+    "car": "Ford Mustang GT",
+    "poles": 9,
+    "wins": 6,
+    "points": 5345,
+    "odds": {
+      "bet365": "0",
+      "sportsbet": "0",
+      "dabble": "0"
+    }
+  },
+  {
+    "place": 3,
     "number": 17,
     "team": "Shell V-Power Racing Team",
     "name": "Brodie Kostecki",
@@ -33,21 +48,6 @@ header('Content-Type: application/json');
     }
   },
   {
-    "place": 3,
-    "number": 88,
-    "team": "Red Bull Ampol Racing",
-    "name": "Broc Feeney",
-    "car": "Ford Mustang GT",
-    "poles": 8,
-    "wins": 8,
-    "points": 5263,
-    "odds": {
-      "bet365": "0",
-      "sportsbet": "0",
-      "dabble": "0"
-    }
-  },
-  {
     "place": 4,
     "number": 1,
     "team": "Mobil1 Optus Racing",
@@ -55,7 +55,7 @@ header('Content-Type: application/json');
     "car": "Toyota GR Supra",
     "poles": 1,
     "wins": 3,
-    "points": 5078,
+    "points": 5128,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -70,7 +70,7 @@ header('Content-Type: application/json');
     "car": "Ford Mustang GT",
     "poles": 3,
     "wins": 2,
-    "points": 2527,
+    "points": 2624,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -79,13 +79,13 @@ header('Content-Type: application/json');
   },
   {
     "place": 6,
-    "number": 888,
-    "team": "Red Bull Ampol Racing",
-    "name": "Will Brown",
+    "number": 26,
+    "team": "Penrite Racing",
+    "name": "Kai Allen",
     "car": "Ford Mustang GT",
-    "poles": 2,
-    "wins": 1,
-    "points": 2454,
+    "poles": 0,
+    "wins": 2,
+    "points": 2508,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -94,13 +94,13 @@ header('Content-Type: application/json');
   },
   {
     "place": 7,
-    "number": 26,
-    "team": "Penrite Racing",
-    "name": "Kai Allen",
+    "number": 888,
+    "team": "Red Bull Ampol Racing",
+    "name": "Will Brown",
     "car": "Ford Mustang GT",
-    "poles": 0,
-    "wins": 2,
-    "points": 2393,
+    "poles": 2,
+    "wins": 1,
+    "points": 2454,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -130,7 +130,7 @@ header('Content-Type: application/json');
     "car": "Toyota GR Supra",
     "poles": 3,
     "wins": 1,
-    "points": 2017,
+    "points": 2087,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -145,7 +145,7 @@ header('Content-Type: application/json');
     "car": "Toyota GR Supra",
     "poles": 1,
     "wins": 1,
-    "points": 1874,
+    "points": 1964,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -175,7 +175,7 @@ header('Content-Type: application/json');
     "car": "Chev Camaro ZL1",
     "poles": 0,
     "wins": 0,
-    "points": 1695,
+    "points": 1759,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -184,6 +184,21 @@ header('Content-Type: application/json');
   },
   {
     "place": 13,
+    "number": 55,
+    "team": "Monster Castrol Racing",
+    "name": "Thomas Randle",
+    "car": "Ford Mustang GT",
+    "poles": 0,
+    "wins": 0,
+    "points": 1751,
+    "odds": {
+      "bet365": "0",
+      "sportsbet": "0",
+      "dabble": "0"
+    }
+  },
+  {
+    "place": 14,
     "number": 7,
     "team": "CoolDrive Racing",
     "name": "James Golding",
@@ -198,14 +213,14 @@ header('Content-Type: application/json');
     }
   },
   {
-    "place": 14,
-    "number": 55,
-    "team": "Monster Castrol Racing",
-    "name": "Thomas Randle",
-    "car": "Ford Mustang GT",
+    "place": 15,
+    "number": 36,
+    "team": "PremiAir Racing",
+    "name": "Cooper Murray",
+    "car": "Chev Camaro ZL1",
     "poles": 0,
     "wins": 0,
-    "points": 1675,
+    "points": 1455,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -213,7 +228,7 @@ header('Content-Type: application/json');
     }
   },
   {
-    "place": 15,
+    "place": 16,
     "number": 20,
     "team": "Snowy River Caravans Racing",
     "name": "David Reynolds",
@@ -228,21 +243,6 @@ header('Content-Type: application/json');
     }
   },
   {
-    "place": 16,
-    "number": 36,
-    "team": "PremiAir Racing",
-    "name": "Cooper Murray",
-    "car": "Chev Camaro ZL1",
-    "poles": 0,
-    "wins": 0,
-    "points": 1349,
-    "odds": {
-      "bet365": "0",
-      "sportsbet": "0",
-      "dabble": "0"
-    }
-  },
-  {
     "place": 17,
     "number": 10,
     "team": "Bendix Racing",
@@ -250,7 +250,7 @@ header('Content-Type: application/json');
     "car": "Chev Camaro ZL1",
     "poles": 1,
     "wins": 0,
-    "points": 1346,
+    "points": 1400,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -265,7 +265,7 @@ header('Content-Type: application/json');
     "car": "Toyota GR Supra",
     "poles": 0,
     "wins": 0,
-    "points": 1267,
+    "points": 1349,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -319,13 +319,13 @@ header('Content-Type: application/json');
   },
   {
     "place": 22,
-    "number": 11,
-    "team": "Objective Racing",
-    "name": "Jackson Walls",
-    "car": "Ford Mustang GT",
+    "number": 9,
+    "team": "Erebus Motorsport",
+    "name": "Jobe Stewart",
+    "car": "Chev Camaro ZL1",
     "poles": 0,
     "wins": 0,
-    "points": 877,
+    "points": 904,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
@@ -334,13 +334,13 @@ header('Content-Type: application/json');
   },
   {
     "place": 23,
-    "number": 9,
-    "team": "Erebus Motorsport",
-    "name": "Jobe Stewart",
-    "car": "Chev Camaro ZL1",
+    "number": 11,
+    "team": "Objective Racing",
+    "name": "Jackson Walls",
+    "car": "Ford Mustang GT",
     "poles": 0,
     "wins": 0,
-    "points": 858,
+    "points": 877,
     "odds": {
       "bet365": "0",
       "sportsbet": "0",
